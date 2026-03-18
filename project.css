@@ -1,0 +1,59 @@
+/* projects.css */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d1117;
+    color: #c9d1d9;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+}
+
+.header p {
+    color: #8b949e;
+}
+
+.projects-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.section-title {
+    color: #58a6ff;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: #161b22;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border-left: 5px solid;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Status Colors */
+.completed {
+    border-color: #2ea043;
+}
+
+.ongoing {
+    border-color: #d29922;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8b949e;
+}
